@@ -1,2 +1,0 @@
-# Moneynote
-Money note
